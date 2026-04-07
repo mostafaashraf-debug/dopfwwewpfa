@@ -1,0 +1,1349 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>مظلات وسواتر الرياض | احترافية وجودة عالية</title>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;900&family=Tajawal:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --gold: #C8A850;
+    --gold-light: #E8C870;
+    --gold-dark: #A07830;
+    --dark: #0A0A0A;
+    --dark2: #111111;
+    --dark3: #1A1A1A;
+    --dark4: #222222;
+    --text: #F0EDE8;
+    --text-muted: #A09880;
+    --green: #25D366;
+    --shadow: rgba(200,168,80,0.15);
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: 'Cairo', sans-serif;
+    background: var(--dark);
+    color: var(--text);
+    overflow-x: hidden;
+  }
+
+  /* ======== NAVBAR ======== */
+  nav {
+    position: fixed;
+    top: 0; left: 0; right: 0;
+    z-index: 1000;
+    background: rgba(10,10,10,0.95);
+    backdrop-filter: blur(20px);
+    border-bottom: 1px solid rgba(200,168,80,0.2);
+    padding: 0 5%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 75px;
+  }
+
+  .nav-logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+
+  .nav-logo-icon {
+    width: 45px;
+    height: 45px;
+    background: linear-gradient(135deg, var(--gold), var(--gold-dark));
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 22px;
+  }
+
+  .nav-logo-text {
+    font-family: 'Tajawal', sans-serif;
+    font-size: 1.3rem;
+    font-weight: 900;
+    color: var(--gold);
+    line-height: 1.1;
+  }
+
+  .nav-logo-text span {
+    display: block;
+    font-size: 0.7rem;
+    font-weight: 400;
+    color: var(--text-muted);
+    letter-spacing: 2px;
+  }
+
+  .nav-links {
+    display: flex;
+    gap: 35px;
+    list-style: none;
+  }
+
+  .nav-links a {
+    color: var(--text-muted);
+    text-decoration: none;
+    font-size: 0.9rem;
+    font-weight: 600;
+    transition: color 0.3s;
+    position: relative;
+  }
+
+  .nav-links a::after {
+    content: '';
+    position: absolute;
+    bottom: -4px; right: 0;
+    width: 0; height: 2px;
+    background: var(--gold);
+    transition: width 0.3s;
+  }
+
+  .nav-links a:hover { color: var(--gold); }
+  .nav-links a:hover::after { width: 100%; }
+
+  .nav-cta {
+    background: linear-gradient(135deg, var(--gold), var(--gold-dark));
+    color: var(--dark) !important;
+    padding: 10px 24px;
+    border-radius: 8px;
+    font-weight: 700 !important;
+    transition: opacity 0.3s, transform 0.2s !important;
+  }
+
+  .nav-cta:hover { opacity: 0.85; transform: translateY(-1px); }
+  .nav-cta::after { display: none !important; }
+
+  /* ======== HERO ======== */
+  .hero {
+    min-height: 100vh;
+    position: relative;
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+    padding-top: 75px;
+  }
+
+  .hero-bg {
+    position: absolute;
+    inset: 0;
+    background:
+      radial-gradient(ellipse 80% 60% at 20% 50%, rgba(200,168,80,0.08) 0%, transparent 60%),
+      radial-gradient(ellipse 50% 80% at 80% 20%, rgba(200,168,80,0.05) 0%, transparent 50%),
+      linear-gradient(180deg, #0A0A0A 0%, #111111 100%);
+  }
+
+  .hero-grid {
+    position: absolute;
+    inset: 0;
+    background-image:
+      linear-gradient(rgba(200,168,80,0.04) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(200,168,80,0.04) 1px, transparent 1px);
+    background-size: 60px 60px;
+  }
+
+  .hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 80px 5%;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    align-items: center;
+    width: 100%;
+  }
+
+  .hero-text { animation: fadeInRight 0.9s ease forwards; }
+
+  .hero-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: rgba(200,168,80,0.1);
+    border: 1px solid rgba(200,168,80,0.3);
+    border-radius: 50px;
+    padding: 8px 18px;
+    font-size: 0.8rem;
+    color: var(--gold);
+    font-weight: 600;
+    margin-bottom: 28px;
+    letter-spacing: 1px;
+  }
+
+  .hero-title {
+    font-family: 'Tajawal', sans-serif;
+    font-size: clamp(2.2rem, 4.5vw, 3.8rem);
+    font-weight: 900;
+    line-height: 1.15;
+    margin-bottom: 22px;
+  }
+
+  .hero-title .gold { color: var(--gold); }
+
+  .hero-desc {
+    font-size: 1.05rem;
+    color: var(--text-muted);
+    line-height: 1.8;
+    margin-bottom: 40px;
+    max-width: 480px;
+  }
+
+  .hero-btns {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+  }
+
+  .btn-primary {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    background: linear-gradient(135deg, var(--gold), var(--gold-dark));
+    color: var(--dark);
+    padding: 15px 32px;
+    border-radius: 10px;
+    font-weight: 700;
+    font-size: 1rem;
+    text-decoration: none;
+    transition: transform 0.2s, box-shadow 0.3s;
+    box-shadow: 0 8px 30px rgba(200,168,80,0.3);
+  }
+
+  .btn-primary:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 14px 40px rgba(200,168,80,0.4);
+  }
+
+  .btn-whatsapp {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    background: rgba(37,211,102,0.12);
+    border: 2px solid rgba(37,211,102,0.4);
+    color: #25D366;
+    padding: 15px 32px;
+    border-radius: 10px;
+    font-weight: 700;
+    font-size: 1rem;
+    text-decoration: none;
+    transition: all 0.3s;
+  }
+
+  .btn-whatsapp:hover {
+    background: rgba(37,211,102,0.2);
+    transform: translateY(-3px);
+    box-shadow: 0 10px 30px rgba(37,211,102,0.2);
+  }
+
+  .hero-stats {
+    display: flex;
+    gap: 40px;
+    margin-top: 50px;
+    padding-top: 40px;
+    border-top: 1px solid rgba(200,168,80,0.15);
+  }
+
+  .stat-item { text-align: center; }
+  .stat-num {
+    font-family: 'Tajawal', sans-serif;
+    font-size: 2rem;
+    font-weight: 900;
+    color: var(--gold);
+  }
+  .stat-label { font-size: 0.78rem; color: var(--text-muted); }
+
+  .hero-visual {
+    animation: fadeInLeft 0.9s ease 0.2s both;
+    position: relative;
+  }
+
+  .hero-img-wrap {
+    position: relative;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 30px 80px rgba(0,0,0,0.5), 0 0 0 1px rgba(200,168,80,0.15);
+  }
+
+  .hero-img-placeholder {
+    width: 100%;
+    aspect-ratio: 4/3;
+    background: linear-gradient(135deg, #1A1A1A, #222, #1A1A1A);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+  }
+
+  .hero-img-placeholder .icon { font-size: 5rem; opacity: 0.6; }
+  .hero-img-placeholder p { color: var(--text-muted); font-size: 0.9rem; }
+
+  .floating-badge {
+    position: absolute;
+    background: var(--dark2);
+    border: 1px solid rgba(200,168,80,0.3);
+    border-radius: 12px;
+    padding: 12px 18px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    backdrop-filter: blur(10px);
+    animation: float 3s ease-in-out infinite;
+  }
+
+  .floating-badge.top-left { top: -20px; right: -20px; animation-delay: 0s; }
+  .floating-badge.bottom-right { bottom: -20px; left: -20px; animation-delay: 1.5s; }
+  .floating-badge .badge-icon { font-size: 1.5rem; }
+  .floating-badge .badge-text { font-size: 0.8rem; color: var(--gold); font-weight: 700; }
+  .floating-badge .badge-sub { font-size: 0.7rem; color: var(--text-muted); }
+
+  /* ======== GALLERY ======== */
+  .section { padding: 90px 5%; max-width: 1300px; margin: 0 auto; }
+  .section-full { padding: 90px 0; background: var(--dark2); }
+  .section-full-inner { max-width: 1300px; margin: 0 auto; padding: 0 5%; }
+
+  .section-header { text-align: center; margin-bottom: 60px; }
+  .section-badge {
+    display: inline-block;
+    background: rgba(200,168,80,0.1);
+    border: 1px solid rgba(200,168,80,0.25);
+    color: var(--gold);
+    padding: 6px 16px;
+    border-radius: 50px;
+    font-size: 0.78rem;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 16px;
+  }
+
+  .section-title {
+    font-family: 'Tajawal', sans-serif;
+    font-size: clamp(1.8rem, 3.5vw, 2.8rem);
+    font-weight: 900;
+    margin-bottom: 12px;
+  }
+
+  .section-title .gold { color: var(--gold); }
+
+  .section-desc { color: var(--text-muted); font-size: 1rem; line-height: 1.7; max-width: 500px; margin: 0 auto; }
+
+  .divider {
+    width: 60px; height: 3px;
+    background: linear-gradient(90deg, var(--gold), transparent);
+    margin: 20px auto 0;
+    border-radius: 2px;
+  }
+
+  /* Gallery Grid */
+  .gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+  }
+
+  .gallery-item {
+    position: relative;
+    border-radius: 16px;
+    overflow: hidden;
+    cursor: pointer;
+    group: true;
+    background: var(--dark3);
+    border: 1px solid rgba(200,168,80,0.1);
+    transition: transform 0.3s, box-shadow 0.3s;
+    aspect-ratio: 4/3;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .gallery-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 20px 50px rgba(200,168,80,0.15);
+    border-color: rgba(200,168,80,0.3);
+  }
+
+  .gallery-item.featured {
+    grid-column: span 2;
+    aspect-ratio: 16/9;
+  }
+
+  .gallery-item .gallery-icon { font-size: 3.5rem; opacity: 0.5; }
+  .gallery-item .gallery-label {
+    margin-top: 12px;
+    color: var(--text-muted);
+    font-size: 0.9rem;
+    font-weight: 600;
+  }
+
+  .gallery-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to top, rgba(200,168,80,0.9) 0%, transparent 60%);
+    opacity: 0;
+    transition: opacity 0.3s;
+    display: flex;
+    align-items: flex-end;
+    padding: 20px;
+  }
+
+  .gallery-item:hover .gallery-overlay { opacity: 1; }
+  .gallery-overlay-text { color: var(--dark); font-weight: 700; font-size: 0.95rem; }
+
+  /* Photo placeholders with nice visuals */
+  .photo-placeholder {
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    inset: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+  }
+
+  .ph-1 { background: linear-gradient(135deg, #1c1c1c 0%, #2a2a1a 50%, #1c1c1c 100%); }
+  .ph-2 { background: linear-gradient(135deg, #1a1c1c 0%, #1a2a20 50%, #1a1c1c 100%); }
+  .ph-3 { background: linear-gradient(135deg, #1c1a1c 0%, #2a1a28 50%, #1c1a1c 100%); }
+  .ph-4 { background: linear-gradient(135deg, #1c1c1a 0%, #2a281a 50%, #1c1c1a 100%); }
+  .ph-5 { background: linear-gradient(135deg, #1a1c1c 0%, #1a2a28 50%, #1a1c1c 100%); }
+  .ph-6 { background: linear-gradient(135deg, #1c1a1a 0%, #281a1a 50%, #1c1a1a 100%); }
+
+  /* ======== SERVICES ======== */
+  .services-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+  }
+
+  .service-card {
+    background: var(--dark3);
+    border: 1px solid rgba(200,168,80,0.1);
+    border-radius: 18px;
+    padding: 36px 28px;
+    text-align: center;
+    transition: all 0.3s;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .service-card::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 50%;
+    transform: translateX(-50%);
+    width: 0; height: 2px;
+    background: linear-gradient(90deg, transparent, var(--gold), transparent);
+    transition: width 0.4s;
+  }
+
+  .service-card:hover::before { width: 100%; }
+  .service-card:hover {
+    border-color: rgba(200,168,80,0.3);
+    transform: translateY(-6px);
+    box-shadow: 0 20px 50px rgba(0,0,0,0.3);
+  }
+
+  .service-icon {
+    width: 70px; height: 70px;
+    background: linear-gradient(135deg, rgba(200,168,80,0.15), rgba(200,168,80,0.05));
+    border: 1px solid rgba(200,168,80,0.2);
+    border-radius: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 2rem;
+    margin: 0 auto 22px;
+    transition: all 0.3s;
+  }
+
+  .service-card:hover .service-icon {
+    background: linear-gradient(135deg, rgba(200,168,80,0.25), rgba(200,168,80,0.1));
+    border-color: rgba(200,168,80,0.5);
+  }
+
+  .service-name {
+    font-family: 'Tajawal', sans-serif;
+    font-size: 1.2rem;
+    font-weight: 700;
+    margin-bottom: 12px;
+    color: var(--text);
+  }
+
+  .service-desc { font-size: 0.88rem; color: var(--text-muted); line-height: 1.7; }
+
+  .service-features {
+    margin-top: 18px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+  }
+
+  .feature-item {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 0.82rem;
+    color: var(--text-muted);
+  }
+
+  .feature-item::before {
+    content: '✓';
+    color: var(--gold);
+    font-weight: 700;
+    font-size: 0.9rem;
+  }
+
+  /* ======== WHY US ======== */
+  .why-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 50px;
+    align-items: center;
+  }
+
+  .why-visual {
+    position: relative;
+  }
+
+  .why-img-box {
+    background: var(--dark3);
+    border: 1px solid rgba(200,168,80,0.15);
+    border-radius: 20px;
+    aspect-ratio: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 8rem;
+    opacity: 0.5;
+  }
+
+  .why-points {
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+  }
+
+  .why-point {
+    display: flex;
+    gap: 18px;
+    align-items: flex-start;
+    padding: 22px;
+    background: var(--dark3);
+    border: 1px solid rgba(200,168,80,0.08);
+    border-radius: 14px;
+    transition: all 0.3s;
+  }
+
+  .why-point:hover {
+    border-color: rgba(200,168,80,0.25);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+  }
+
+  .why-point-icon {
+    width: 48px; height: 48px; min-width: 48px;
+    background: linear-gradient(135deg, rgba(200,168,80,0.2), rgba(200,168,80,0.05));
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.4rem;
+  }
+
+  .why-point-title {
+    font-weight: 700;
+    font-size: 1rem;
+    margin-bottom: 5px;
+    color: var(--text);
+  }
+
+  .why-point-desc { font-size: 0.85rem; color: var(--text-muted); line-height: 1.6; }
+
+  /* ======== CONTACT ======== */
+  .contact-section {
+    padding: 90px 5%;
+    background: linear-gradient(180deg, var(--dark2) 0%, var(--dark) 100%);
+  }
+
+  .contact-inner {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    align-items: start;
+  }
+
+  .contact-info { }
+
+  .contact-title {
+    font-family: 'Tajawal', sans-serif;
+    font-size: 2.2rem;
+    font-weight: 900;
+    margin-bottom: 16px;
+  }
+
+  .contact-desc { color: var(--text-muted); font-size: 1rem; line-height: 1.7; margin-bottom: 40px; }
+
+  .contact-cards {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  .contact-card {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    background: var(--dark3);
+    border: 1px solid rgba(200,168,80,0.12);
+    border-radius: 14px;
+    padding: 20px 22px;
+    text-decoration: none;
+    color: var(--text);
+    transition: all 0.3s;
+  }
+
+  .contact-card:hover {
+    border-color: rgba(200,168,80,0.3);
+    transform: translateX(-5px);
+    box-shadow: 5px 10px 30px rgba(0,0,0,0.2);
+  }
+
+  .contact-card-icon {
+    width: 52px; height: 52px; min-width: 52px;
+    border-radius: 13px;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 1.5rem;
+  }
+
+  .icon-call { background: linear-gradient(135deg, rgba(200,168,80,0.2), rgba(200,168,80,0.05)); }
+  .icon-wa { background: linear-gradient(135deg, rgba(37,211,102,0.2), rgba(37,211,102,0.05)); }
+
+  .contact-card-label { font-size: 0.78rem; color: var(--text-muted); margin-bottom: 3px; }
+  .contact-card-value { font-weight: 700; font-size: 1.1rem; direction: ltr; text-align: right; }
+  .call-value { color: var(--gold); }
+  .wa-value { color: #25D366; }
+
+  /* Contact Form */
+  .contact-form-box {
+    background: var(--dark3);
+    border: 1px solid rgba(200,168,80,0.12);
+    border-radius: 20px;
+    padding: 36px;
+  }
+
+  .form-title {
+    font-family: 'Tajawal', sans-serif;
+    font-size: 1.4rem;
+    font-weight: 700;
+    margin-bottom: 26px;
+    color: var(--gold);
+  }
+
+  .form-group { margin-bottom: 18px; }
+
+  .form-group label {
+    display: block;
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: var(--text-muted);
+    margin-bottom: 8px;
+  }
+
+  .form-group input,
+  .form-group select,
+  .form-group textarea {
+    width: 100%;
+    background: var(--dark4);
+    border: 1px solid rgba(200,168,80,0.15);
+    border-radius: 10px;
+    padding: 13px 16px;
+    color: var(--text);
+    font-family: 'Cairo', sans-serif;
+    font-size: 0.9rem;
+    outline: none;
+    transition: border-color 0.3s;
+    appearance: none;
+  }
+
+  .form-group input:focus,
+  .form-group select:focus,
+  .form-group textarea:focus {
+    border-color: rgba(200,168,80,0.5);
+    box-shadow: 0 0 0 3px rgba(200,168,80,0.07);
+  }
+
+  .form-group textarea { resize: vertical; min-height: 100px; }
+
+  .form-group select option { background: var(--dark4); }
+
+  .form-submit {
+    width: 100%;
+    background: linear-gradient(135deg, var(--gold), var(--gold-dark));
+    color: var(--dark);
+    border: none;
+    padding: 15px;
+    border-radius: 10px;
+    font-family: 'Cairo', sans-serif;
+    font-size: 1rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.3s;
+    margin-top: 8px;
+  }
+
+  .form-submit:hover {
+    opacity: 0.85;
+    transform: translateY(-2px);
+    box-shadow: 0 10px 30px rgba(200,168,80,0.3);
+  }
+
+  /* ======== FLOATING BUTTONS ======== */
+  .float-buttons {
+    position: fixed;
+    bottom: 30px;
+    left: 30px;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    z-index: 999;
+  }
+
+  .float-btn {
+    width: 58px; height: 58px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    font-size: 1.6rem;
+    transition: all 0.3s;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.3);
+    position: relative;
+  }
+
+  .float-btn:hover { transform: scale(1.12); }
+
+  .float-btn-call {
+    background: linear-gradient(135deg, var(--gold), var(--gold-dark));
+    color: var(--dark);
+  }
+
+  .float-btn-wa {
+    background: #25D366;
+    color: white;
+  }
+
+  .float-tooltip {
+    position: absolute;
+    right: 70px;
+    background: var(--dark3);
+    color: var(--text);
+    padding: 6px 14px;
+    border-radius: 8px;
+    font-size: 0.8rem;
+    font-weight: 600;
+    white-space: nowrap;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.3s;
+    border: 1px solid rgba(200,168,80,0.2);
+  }
+
+  .float-btn:hover .float-tooltip { opacity: 1; }
+
+  /* Pulse effect */
+  .float-btn-wa::before {
+    content: '';
+    position: absolute;
+    inset: -4px;
+    border-radius: 50%;
+    background: rgba(37,211,102,0.3);
+    animation: pulse 2s infinite;
+  }
+
+  /* ======== FOOTER ======== */
+  footer {
+    background: var(--dark);
+    border-top: 1px solid rgba(200,168,80,0.1);
+    padding: 50px 5% 30px;
+    text-align: center;
+  }
+
+  .footer-inner { max-width: 900px; margin: 0 auto; }
+
+  .footer-logo {
+    font-family: 'Tajawal', sans-serif;
+    font-size: 1.8rem;
+    font-weight: 900;
+    color: var(--gold);
+    margin-bottom: 10px;
+  }
+
+  .footer-tagline { color: var(--text-muted); font-size: 0.9rem; margin-bottom: 30px; }
+
+  .footer-links {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    list-style: none;
+    flex-wrap: wrap;
+    margin-bottom: 35px;
+  }
+
+  .footer-links a {
+    color: var(--text-muted);
+    text-decoration: none;
+    font-size: 0.88rem;
+    transition: color 0.3s;
+  }
+
+  .footer-links a:hover { color: var(--gold); }
+
+  .footer-bottom {
+    color: var(--text-muted);
+    font-size: 0.78rem;
+    padding-top: 25px;
+    border-top: 1px solid rgba(255,255,255,0.05);
+  }
+
+  .footer-bottom .gold { color: var(--gold); }
+
+  /* ======== ANIMATIONS ======== */
+  @keyframes fadeInRight {
+    from { opacity: 0; transform: translateX(40px); }
+    to { opacity: 1; transform: translateX(0); }
+  }
+
+  @keyframes fadeInLeft {
+    from { opacity: 0; transform: translateX(-40px); }
+    to { opacity: 1; transform: translateX(0); }
+  }
+
+  @keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-10px); }
+  }
+
+  @keyframes pulse {
+    0%, 100% { transform: scale(1); opacity: 0.7; }
+    50% { transform: scale(1.3); opacity: 0; }
+  }
+
+  /* ======== MOBILE ======== */
+  @media (max-width: 900px) {
+    .nav-links { display: none; }
+
+    .hero-content { grid-template-columns: 1fr; gap: 40px; text-align: center; }
+    .hero-text { animation: none; }
+    .hero-visual { animation: none; }
+    .hero-btns { justify-content: center; }
+    .hero-stats { justify-content: center; }
+    .hero-desc { margin: 0 auto 40px; }
+
+    .gallery-grid { grid-template-columns: 1fr 1fr; }
+    .gallery-item.featured { grid-column: span 2; }
+
+    .services-grid { grid-template-columns: 1fr; }
+
+    .why-grid { grid-template-columns: 1fr; }
+    .why-visual { display: none; }
+
+    .contact-inner { grid-template-columns: 1fr; }
+
+    .floating-badge { display: none; }
+  }
+
+  @media (max-width: 600px) {
+    .gallery-grid { grid-template-columns: 1fr; }
+    .gallery-item.featured { grid-column: span 1; aspect-ratio: 4/3; }
+    .hero-stats { gap: 20px; }
+    .hero-btns { flex-direction: column; }
+    .btn-primary, .btn-whatsapp { justify-content: center; }
+  }
+</style>
+</head>
+<body>
+
+<!-- ======== NAVBAR ======== -->
+<nav>
+  <div class="nav-logo">
+    <div class="nav-logo-icon">⛺</div>
+    <div class="nav-logo-text">
+      مظلات وسواتر
+      <span>RIYADH • SINCE 2010</span>
+    </div>
+  </div>
+  <ul class="nav-links">
+    <li><a href="#gallery">معرض الأعمال</a></li>
+    <li><a href="#services">خدماتنا</a></li>
+    <li><a href="#why">لماذا نحن</a></li>
+    <li><a href="#contact" class="nav-cta">تواصل معنا</a></li>
+  </ul>
+</nav>
+
+<!-- ======== HERO ======== -->
+<section class="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-grid"></div>
+  <div class="hero-content">
+    <div class="hero-text">
+      <div class="hero-badge">⭐ الرياض - الرقم 1 في المملكة</div>
+      <h1 class="hero-title">
+        مظلات وسواتر<br>
+        <span class="gold">بجودة استثنائية</span><br>
+        وأسعار لا تُقارن
+      </h1>
+      <p class="hero-desc">
+        نقدم أفضل حلول الحماية والخصوصية لمنزلك ومشروعك في الرياض.
+        مظلات سيارات، سواتر، بيوت شعر، وبرجولات بأعلى جودة وضمان شامل.
+      </p>
+      <div class="hero-btns">
+        <a href="tel:0555139712" class="btn-primary">
+          📞 اتصل الآن
+        </a>
+        <a href="https://wa.me/966555139712" target="_blank" class="btn-whatsapp">
+          💬 واتساب
+        </a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat-item">
+          <div class="stat-num">500+</div>
+          <div class="stat-label">مشروع منجز</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-num">15+</div>
+          <div class="stat-label">سنة خبرة</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-num">100%</div>
+          <div class="stat-label">رضا العميل</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-visual">
+      <div class="hero-img-wrap">
+        <div class="hero-img-placeholder">
+          <div class="icon">🏕️</div>
+          <p>أعمالنا المتميزة في الرياض</p>
+        </div>
+      </div>
+      <div class="floating-badge top-left">
+        <span class="badge-icon">🏆</span>
+        <div>
+          <div class="badge-text">الأفضل في الرياض</div>
+          <div class="badge-sub">جائزة الجودة 2024</div>
+        </div>
+      </div>
+      <div class="floating-badge bottom-right">
+        <span class="badge-icon">✅</span>
+        <div>
+          <div class="badge-text">ضمان 5 سنوات</div>
+          <div class="badge-sub">على جميع الأعمال</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ======== GALLERY ======== -->
+<section class="section-full" id="gallery">
+  <div class="section-full-inner">
+    <div class="section-header">
+      <div class="section-badge">📸 معرض الأعمال</div>
+      <h2 class="section-title">أعمالنا <span class="gold">تتحدث عن نفسها</span></h2>
+      <p class="section-desc">نماذج من مشاريعنا المنجزة في الرياض ومختلف مناطق المملكة</p>
+      <div class="divider"></div>
+    </div>
+
+    <div class="gallery-grid">
+      <div class="gallery-item featured ph-1">
+        <div class="photo-placeholder">
+          <div style="font-size:5rem">🏕️</div>
+          <div style="color:var(--text-muted);font-size:0.95rem;font-weight:600">مظلة سيارات فاخرة - فيلا خاصة</div>
+        </div>
+        <div class="gallery-overlay">
+          <div class="gallery-overlay-text">🔥 مظلة فاخرة مع إضاءة ليد</div>
+        </div>
+      </div>
+
+      <div class="gallery-item ph-2">
+        <div class="photo-placeholder">
+          <div style="font-size:3.5rem">🪨</div>
+          <div style="color:var(--text-muted);font-size:0.85rem;font-weight:600">ساتر حجري فاخر</div>
+        </div>
+        <div class="gallery-overlay">
+          <div class="gallery-overlay-text">ساتر بطوب صخري</div>
+        </div>
+      </div>
+
+      <div class="gallery-item ph-3">
+        <div class="photo-placeholder">
+          <div style="font-size:3.5rem">🌿</div>
+          <div style="color:var(--text-muted);font-size:0.85rem;font-weight:600">برجولة خشبية</div>
+        </div>
+        <div class="gallery-overlay">
+          <div class="gallery-overlay-text">برجولة خشبية للحديقة</div>
+        </div>
+      </div>
+
+      <div class="gallery-item ph-4">
+        <div class="photo-placeholder">
+          <div style="font-size:3.5rem">⛺</div>
+          <div style="color:var(--text-muted);font-size:0.85rem;font-weight:600">بيت شعر تراثي</div>
+        </div>
+        <div class="gallery-overlay">
+          <div class="gallery-overlay-text">بيت شعر أصيل</div>
+        </div>
+      </div>
+
+      <div class="gallery-item ph-5">
+        <div class="photo-placeholder">
+          <div style="font-size:3.5rem">🏗️</div>
+          <div style="color:var(--text-muted);font-size:0.85rem;font-weight:600">ساتر حديد مشغول</div>
+        </div>
+        <div class="gallery-overlay">
+          <div class="gallery-overlay-text">ساتر حديد فني</div>
+        </div>
+      </div>
+
+      <div class="gallery-item ph-6">
+        <div class="photo-placeholder">
+          <div style="font-size:3.5rem">☂️</div>
+          <div style="color:var(--text-muted);font-size:0.85rem;font-weight:600">مظلة مسبح</div>
+        </div>
+        <div class="gallery-overlay">
+          <div class="gallery-overlay-text">مظلة بولي كربونيت للمسبح</div>
+        </div>
+      </div>
+    </div>
+
+    <p style="text-align:center;color:var(--text-muted);margin-top:30px;font-size:0.88rem;">
+      💡 يمكنك إضافة صورك الحقيقية مكان هذه النماذج لعرض أعمالك الفعلية
+    </p>
+  </div>
+</section>
+
+<!-- ======== SERVICES ======== -->
+<section class="section" id="services">
+  <div class="section-header">
+    <div class="section-badge">🛠️ خدماتنا</div>
+    <h2 class="section-title">كل ما تحتاجه <span class="gold">تحت سقف واحد</span></h2>
+    <p class="section-desc">نوفر حلولاً متكاملة للمظلات والسواتر بمختلف الأنواع والخامات</p>
+    <div class="divider"></div>
+  </div>
+
+  <div class="services-grid">
+
+    <div class="service-card">
+      <div class="service-icon">🏠</div>
+      <div class="service-name">مظلات السيارات</div>
+      <p class="service-desc">حماية سيارتك من الشمس والحرارة بأفضل الخامات المعتمدة</p>
+      <div class="service-features">
+        <div class="feature-item">قماش PVC عالي الجودة</div>
+        <div class="feature-item">هياكل حديدية مجلفنة</div>
+        <div class="feature-item">متاحة بألوان متعددة</div>
+        <div class="feature-item">ضمان 3 سنوات</div>
+      </div>
+    </div>
+
+    <div class="service-card">
+      <div class="service-icon">🪟</div>
+      <div class="service-name">السواتر</div>
+      <p class="service-desc">سواتر بكافة الأنواع لضمان خصوصية تامة وجمالية عالية</p>
+      <div class="service-features">
+        <div class="feature-item">سواتر حديد مشغول</div>
+        <div class="feature-item">سواتر خشبية بلاستيك</div>
+        <div class="feature-item">سواتر قماش وسياج</div>
+        <div class="feature-item">تصميم حسب الطلب</div>
+      </div>
+    </div>
+
+    <div class="service-card">
+      <div class="service-icon">⛺</div>
+      <div class="service-name">بيوت الشعر</div>
+      <p class="service-desc">تراث أصيل وتصميم عصري للاستمتاع في فناء منزلك</p>
+      <div class="service-features">
+        <div class="feature-item">بيوت شعر تراثية</div>
+        <div class="feature-item">أقمشة مقاومة للعوامل</div>
+        <div class="feature-item">إضاءة داخلية اختيارية</div>
+        <div class="feature-item">تركيب سريع ومحترف</div>
+      </div>
+    </div>
+
+    <div class="service-card">
+      <div class="service-icon">🌿</div>
+      <div class="service-name">البرجولات</div>
+      <p class="service-desc">برجولات أنيقة لحدائقك ومسابحك بأحدث التصاميم العالمية</p>
+      <div class="service-features">
+        <div class="feature-item">برجولات خشبية</div>
+        <div class="feature-item">برجولات حديدية</div>
+        <div class="feature-item">تصاميم أوروبية عصرية</div>
+        <div class="feature-item">ضمان 5 سنوات</div>
+      </div>
+    </div>
+
+    <div class="service-card">
+      <div class="service-icon">☂️</div>
+      <div class="service-name">مظلات البولي كربونيت</div>
+      <p class="service-desc">أقوى خامات الشفافية والحماية من الأشعة فوق البنفسجية</p>
+      <div class="service-features">
+        <div class="feature-item">شفافة ومضيئة</div>
+        <div class="feature-item">مقاومة للكسر</div>
+        <div class="feature-item">تمنع 99% من UV</div>
+        <div class="feature-item">مثالية للمداخل</div>
+      </div>
+    </div>
+
+    <div class="service-card">
+      <div class="service-icon">🔧</div>
+      <div class="service-name">الصيانة والترميم</div>
+      <p class="service-desc">خدمة صيانة دورية وترميم لجميع أنواع المظلات والسواتر القديمة</p>
+      <div class="service-features">
+        <div class="feature-item">كشف وتشخيص مجاني</div>
+        <div class="feature-item">قطع غيار أصلية</div>
+        <div class="feature-item">خدمة طارئة 24 ساعة</div>
+        <div class="feature-item">فريق محترف ومؤهل</div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ======== WHY US ======== -->
+<section class="section-full" id="why">
+  <div class="section-full-inner">
+    <div class="section-header">
+      <div class="section-badge">💪 لماذا نحن</div>
+      <h2 class="section-title">الفرق الذي <span class="gold">يجعلنا الأفضل</span></h2>
+      <div class="divider"></div>
+    </div>
+
+    <div class="why-grid">
+      <div class="why-visual">
+        <div class="why-img-box">🏆</div>
+      </div>
+
+      <div class="why-points">
+        <div class="why-point">
+          <div class="why-point-icon">🛡️</div>
+          <div>
+            <div class="why-point-title">ضمان شامل لجميع الأعمال</div>
+            <div class="why-point-desc">نقدم ضماناً يصل إلى 5 سنوات على الهياكل وسنة على الأقمشة مع خدمة صيانة متكاملة.</div>
+          </div>
+        </div>
+
+        <div class="why-point">
+          <div class="why-point-icon">⚡</div>
+          <div>
+            <div class="why-point-title">تنفيذ سريع واحترافي</div>
+            <div class="why-point-desc">فريقنا المدرب يُنجز المشاريع في أقصر وقت ممكن دون المساس بالجودة.</div>
+          </div>
+        </div>
+
+        <div class="why-point">
+          <div class="why-point-icon">💰</div>
+          <div>
+            <div class="why-point-title">أسعار تنافسية وشفافة</div>
+            <div class="why-point-desc">لا رسوم خفية — نقدم تسعيرة واضحة قبل البدء ونلتزم بها حتى التسليم.</div>
+          </div>
+        </div>
+
+        <div class="why-point">
+          <div class="why-point-icon">🎨</div>
+          <div>
+            <div class="why-point-title">تصاميم مخصصة لكل عميل</div>
+            <div class="why-point-desc">نوفر مخططات ثلاثية الأبعاد قبل التنفيذ لضمان رضاك التام عن النتيجة.</div>
+          </div>
+        </div>
+
+        <div class="why-point">
+          <div class="why-point-icon">📍</div>
+          <div>
+            <div class="why-point-title">خدمة الرياض بالكامل</div>
+            <div class="why-point-desc">نصل إلى جميع أحياء الرياض والمناطق المجاورة مع خدمة توصيل وتركيب شاملة.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ======== CONTACT ======== -->
+<section class="contact-section" id="contact">
+  <div class="contact-inner">
+
+    <div class="contact-info">
+      <div class="section-badge" style="display:inline-block;margin-bottom:16px">📞 تواصل معنا</div>
+      <h2 class="contact-title">نحن هنا <span style="color:var(--gold)">لخدمتك</span></h2>
+      <p class="contact-desc">تواصل معنا الآن للحصول على استشارة مجانية وعرض سعر فوري. فريقنا متاح طوال أيام الأسبوع من 7 صباحاً حتى 11 مساءً.</p>
+
+      <div class="contact-cards">
+        <a href="tel:0555139712" class="contact-card">
+          <div class="contact-card-icon icon-call">📞</div>
+          <div>
+            <div class="contact-card-label">اتصل بنا مباشرة</div>
+            <div class="contact-card-value call-value">0555139712</div>
+          </div>
+        </a>
+
+        <a href="https://wa.me/966555139712" target="_blank" class="contact-card">
+          <div class="contact-card-icon icon-wa">💬</div>
+          <div>
+            <div class="contact-card-label">تواصل عبر واتساب</div>
+            <div class="contact-card-value wa-value">0555139712</div>
+          </div>
+        </a>
+
+        <div class="contact-card" style="cursor:default">
+          <div class="contact-card-icon" style="background:linear-gradient(135deg,rgba(100,150,255,0.2),rgba(100,150,255,0.05));font-size:1.5rem">📍</div>
+          <div>
+            <div class="contact-card-label">موقعنا</div>
+            <div class="contact-card-value" style="color:var(--text);font-size:0.95rem">الرياض، المملكة العربية السعودية</div>
+          </div>
+        </div>
+
+        <div class="contact-card" style="cursor:default">
+          <div class="contact-card-icon" style="background:linear-gradient(135deg,rgba(255,150,100,0.2),rgba(255,150,100,0.05));font-size:1.5rem">🕐</div>
+          <div>
+            <div class="contact-card-label">أوقات العمل</div>
+            <div class="contact-card-value" style="color:var(--text);font-size:0.95rem">7 صباحاً – 11 مساءً / طوال الأسبوع</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="contact-form-box">
+      <div class="form-title">🗒️ اطلب عرض سعر مجاني</div>
+
+      <div class="form-group">
+        <label>الاسم الكريم</label>
+        <input type="text" placeholder="أدخل اسمك">
+      </div>
+
+      <div class="form-group">
+        <label>رقم الجوال</label>
+        <input type="tel" placeholder="05xxxxxxxx">
+      </div>
+
+      <div class="form-group">
+        <label>نوع الخدمة المطلوبة</label>
+        <select>
+          <option value="">اختر نوع الخدمة</option>
+          <option>مظلة سيارات</option>
+          <option>ساتر</option>
+          <option>برجولة</option>
+          <option>بيت شعر</option>
+          <option>مظلة بولي كربونيت</option>
+          <option>صيانة وترميم</option>
+          <option>أخرى</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label>تفاصيل إضافية (اختياري)</label>
+        <textarea placeholder="اكتب لنا أي تفاصيل إضافية عن مشروعك..."></textarea>
+      </div>
+
+      <button class="form-submit" onclick="sendWhatsApp()">
+        📲 أرسل الطلب عبر واتساب
+      </button>
+    </div>
+
+  </div>
+</section>
+
+<!-- ======== FOOTER ======== -->
+<footer>
+  <div class="footer-inner">
+    <div class="footer-logo">⛺ مظلات وسواتر الرياض</div>
+    <div class="footer-tagline">جودة لا تُنافَس • أسعار لا تُقارَن • خدمة لا تُنسى</div>
+
+    <ul class="footer-links">
+      <li><a href="#gallery">معرض الأعمال</a></li>
+      <li><a href="#services">خدماتنا</a></li>
+      <li><a href="#why">مميزاتنا</a></li>
+      <li><a href="#contact">تواصل معنا</a></li>
+    </ul>
+
+    <div class="footer-bottom">
+      جميع الحقوق محفوظة © 2024 — <span class="gold">مظلات وسواتر الرياض</span>
+      <br><br>
+      <a href="tel:0555139712" style="color:var(--gold);text-decoration:none;font-weight:700">📞 0555139712</a>
+    </div>
+  </div>
+</footer>
+
+<!-- ======== FLOATING BUTTONS ======== -->
+<div class="float-buttons">
+  <a href="tel:0555139712" class="float-btn float-btn-call">
+    📞
+    <span class="float-tooltip">اتصل الآن</span>
+  </a>
+  <a href="https://wa.me/966555139712" target="_blank" class="float-btn float-btn-wa">
+    💬
+    <span class="float-tooltip">واتساب</span>
+  </a>
+</div>
+
+<script>
+  // WhatsApp form sender
+  function sendWhatsApp() {
+    const name = document.querySelector('input[type="text"]').value.trim();
+    const phone = document.querySelector('input[type="tel"]').value.trim();
+    const service = document.querySelector('select').value;
+    const details = document.querySelector('textarea').value.trim();
+
+    if (!name || !phone) {
+      alert('يرجى إدخال الاسم ورقم الجوال على الأقل');
+      return;
+    }
+
+    let msg = `مرحباً، أريد الاستفسار عن:\n`;
+    msg += `👤 الاسم: ${name}\n`;
+    msg += `📱 الجوال: ${phone}\n`;
+    if (service) msg += `🛠️ الخدمة: ${service}\n`;
+    if (details) msg += `📝 التفاصيل: ${details}`;
+
+    window.open(`https://wa.me/966555139712?text=${encodeURIComponent(msg)}`, '_blank');
+  }
+
+  // Navbar scroll effect
+  window.addEventListener('scroll', () => {
+    const nav = document.querySelector('nav');
+    if (window.scrollY > 50) {
+      nav.style.background = 'rgba(10,10,10,0.98)';
+    } else {
+      nav.style.background = 'rgba(10,10,10,0.95)';
+    }
+  });
+
+  // Animate sections on scroll
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.style.opacity = '1';
+        entry.target.style.transform = 'translateY(0)';
+      }
+    });
+  }, { threshold: 0.1 });
+
+  document.querySelectorAll('.service-card, .why-point, .gallery-item, .contact-card').forEach(el => {
+    el.style.opacity = '0';
+    el.style.transform = 'translateY(20px)';
+    el.style.transition = 'opacity 0.5s ease, transform 0.5s ease';
+    observer.observe(el);
+  });
+</script>
+
+</body>
+</html>
